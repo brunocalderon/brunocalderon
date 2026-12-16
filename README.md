@@ -1,8 +1,6 @@
 # About Me
 
-**Retired. Still building.**
-
-I'm retired and spend my time building software for myself. I follow problems I find interesting, usually around commerce, payments, automation, and infrastructure.
+I'm currently spending my time building software for myself. I follow problems I find interesting, usually around commerce, payments, automation, and infrastructure.
 
 **Stack:** TypeScript · JavaScript · Node.js · React · PostgreSQL · Cloudflare · AWS · Shopify
 
